@@ -45,3 +45,7 @@ git clone https://github.com/studio-js/ainews-knowledge.git .claude/skills/ainew
 
 - [ainews-run](https://github.com/studio-js/ainews-run): 한 호를 수집부터 발행까지 진행하는 순서
 - [ainews-ops](https://github.com/studio-js/ainews-ops): 파이프라인의 진행 상태, 비용, 가드 훅, 설치 점검
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다.
