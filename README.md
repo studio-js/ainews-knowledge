@@ -13,7 +13,7 @@ AI 뉴스 지식 DB의 과거 호를 조회하고 별칭 사전을 관리하는 
 | 이 글에 등록된 엔티티가 있는가 | `scripts/entities.py link "<글>"` |
 | 추출 결과가 온톨로지 정의를 지켰는가 | `scripts/ontology.py validate <호>` |
 
-MCP 서버가 연결된 세션에서는 `search_news`, `get_entity`, `check_coverage`, `issue_status` 도구로 같은 내용을 조회합니다. 도구와 명령이 같은 함수를 호출하므로 결과도 같습니다.
+MCP 서버가 연결된 세션에서는 `search_news`, `get_entity`, `check_coverage`, `issue_status` 도구로 같은 내용을 조회합니다. 도구와 명령이 같은 함수를 호출하므로 결과도 같습니다. 내보낸 RDF 그래프에 SELECT와 ASK 질의를 실행하는 `sparql_query` 도구까지 MCP 도구는 5개입니다.
 
 과거 호와 같은 사건으로 분류된 항목에는 근거(같은 URL, 유사도, 공유한 엔티티)가 남습니다. 유사도만 높고 근거가 없는 항목은 같은 사건으로 분류하지 않습니다. 분류 기준값은 프로젝트의 코드에 있습니다.
 

@@ -18,7 +18,7 @@ description: 과거 [AI뉴스] 호의 지식층을 조회한다 — 이 기사�
 | 텍스트에 어떤 아는 엔티티가 있나 | `.venv/bin/python scripts/entities.py link "<텍스트>"` |
 | 추출 결과가 계약을 지켰나 | `.venv/bin/python scripts/ontology.py validate <MMDD>` |
 
-MCP 서버(`ainews`)가 연결된 세션에서는 같은 질문을 `search_news` · `get_entity` · `check_coverage` · `issue_status` 도구로 묻는다. 도구와 CLI는 같은 함수를 부르므로 답이 같다.
+MCP 서버(`ainews`)가 연결된 세션에서는 같은 질문을 `search_news` · `get_entity` · `check_coverage` · `issue_status` 도구로 묻는다. 도구와 CLI는 같은 함수를 부르므로 답이 같다. 내보낸 RDF 그래프에 직접 묻는 `sparql_query`(SELECT · ASK만, 시간 제한)도 있다.
 
 ## `07_prior_coverage.json` 읽는 법
 
